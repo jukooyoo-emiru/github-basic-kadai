@@ -1,0 +1,19 @@
+$ echo "Hello, world!" >> hello_world.txt
+
+emirc@LAPTOP-24NNHIOD MINGW64 /c/SAMURAI/TEST/git_challenge (main)
+$ git add hello_world.txt
+warning: in the working copy of 'hello_world.txt', LF will be replaced by CRLF the next time Git touches it
+
+emirc@LAPTOP-24NNHIOD MINGW64 /c/SAMURAI/TEST/git_challenge (main)
+$ git add hello_world.txt
+warning: in the working copy of 'hello_world.txt', LF will be replaced by CRLF the next time Git touches it
+
+emirc@LAPTOP-24NNHIOD MINGW64 /c/SAMURAI/TEST/git_challenge (main)
+$ git commit -m "日本語訳を追記"
+[main 861bbfd] 日本語訳を追記
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+emirc@LAPTOP-24NNHIOD MINGW64 /c/SAMURAI/TEST/git_challenge (main)
+$ git log --oneline
+861bbfd (HEAD -> main) 日本語訳を追記
+e83c6e7 最初のコミット
